@@ -2,4 +2,4 @@ In this section we offer a few guides for whoever wants to use or contribute to 
 
 ### User guides
 
-* [Hello Window](https://github.com/uspgamedev/ugdk/wiki/Hello-Window)
+* [Hello Window](https://github.com/uspgamedev/ugdk/wiki/Hello-Window!)
