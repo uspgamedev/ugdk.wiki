@@ -1,4 +1,4 @@
-Here we document UGDK's code structure, API, and other implementation details. Much like other engines, there are separate modules for each specific concern the engine must handle.
+Here we document UGDK's code structure, API, and other implementation details. First, we talk about the libraries and compiling environments we decided to use, agout our code standard, and an overview of the engine's architecture. The second part present the API's organization. Much like other engines, there are separate modules for each specific concern the engine must handle. Their use and implementation are discussed one by one.
 
 ***
 
@@ -9,5 +9,5 @@ Here we document UGDK's code structure, API, and other implementation details. M
 2. Modules description
    1. System
    2. Action
-   3. Graphic
-   4. Audio
+   3. Audio
+   4. Graphic
