@@ -6,8 +6,20 @@ Here we document UGDK's code structure, API, and other implementation details. F
    1. Dependencies and other auxiliary tools
    2. Code standard
    3. Overview
-2. Modules description
+2. Core Modules
    1. System
    2. Action
-   3. Audio
-   4. Graphic
+   3. Desktop
+   4. Audio
+3. 2D Modules
+   1. Graphic
+   2. Text
+4. 3D Modules
+   1. Ogre
+   2. UI
+5. Pyramidworks
+   1. Geometry
+   2. Collision
+6. Bulletworks
+   1. Bodies
+   2. Collision
