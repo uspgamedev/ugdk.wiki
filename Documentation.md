@@ -17,9 +17,9 @@ Here we document UGDK's code structure, API, and other implementation details. F
 4. 3D Modules
    1. Ogre
    2. UI
-5. Pyramidworks
+5. PyramidWorks
    1. Geometry
    2. Collision
-6. Bulletworks
+6. BulletWorks
    1. Bodies
    2. Collision
