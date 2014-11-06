@@ -6,4 +6,4 @@ In this section we offer a few guides for whoever wants to use or contribute to 
 
 ### Environment Setup
 
-* [Windows](https://github.com/uspgamedev/ugdk/wiki/EnvironmentSetup-Windows)
+* [Windows](https://github.com/uspgamedev/ugdk/wiki/Environment-Setup---Windows)
