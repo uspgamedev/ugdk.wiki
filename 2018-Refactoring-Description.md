@@ -1,6 +1,8 @@
 
 @kazuo256 and @josealvim have discussed the current nature of the Graphics System, and have reached a state we want to change a bunch of things about the engine.
 
+![](https://linux.ime.usp.br/~josealvim/hosted_imgs/ugdk_discussion-180615.jpeg)
+
 We'd like to:
 
 # Hide the ugly parts of the engine from the user:
